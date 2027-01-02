@@ -15,6 +15,13 @@ Yash Raj Singh | MBA - Finance & Business Analytics | BIT Mesra
 
 ---
 
+## Executive Dashboard
+
+![Accounts Receivable and Credit Risk Dashboard](./Public_Dashboard.png)
+
+*Public portfolio version displaying aggregate financial insights without individual customer identifiers or balances.*
+
+---
 ## Project Overview
 
 An independent financial analytics portfolio project focused on accounts receivable management, credit risk assessment, working capital management and collection prioritisation.
